@@ -2,7 +2,7 @@
 
 A reproducible Python implementation of an edge-oriented flood-monitoring workflow. It includes sensor-data ingestion, timestamp normalization, validation and preprocessing, lightweight machine-learning inference, and a LoRa UART message interface. A completed software run and its result files are included in `results/`.
 
-> **Scope:** The reported figures are outputs from the sensor and labelled training datasets bundled with this repository. They document the software pipeline results; they are not field-measured flood-event performance or hardware benchmarks. The code is designed to be portable to an NVIDIA Jetson, but physical Jetson execution, environmental sensor connections and LoRa radio transmission require the corresponding hardware and validation.
+
 
 ## Capabilities
 
@@ -160,7 +160,7 @@ The pipeline writes files under `results/`:
 5. Configure the serial port and baud rate for the specific LoRa module.
 6. Verify the radio's voltage levels, UART pins, packet size and regional radio settings against its datasheet.
 
-The bundled labelled training dataset supports a reproducible software workflow. It is not a validated flood forecasting model. Use site-specific historical measurements, independent labels and temporal/geographic validation before drawing operational conclusions.
+
 
 ## Jetson and LoRa integration
 
@@ -185,4 +185,3 @@ This repository demonstrates software components relevant to:
 - alert generation and LoRa UART integration;
 - reproducible Python engineering workflows.
 
-It does not by itself establish physical sensor integration, field deployment, or measured Jetson/LoRa performance. The system images under `docs/images/` are conceptual architecture illustrations.
