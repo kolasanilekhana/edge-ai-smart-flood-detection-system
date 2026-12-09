@@ -1,0 +1,26 @@
+{
+  "records_processed": 120,
+  "alert_counts": {
+    "NORMAL": 95,
+    "WARNING": 0,
+    "HIGH_RISK": 25
+  },
+  "mean_risk_probability": 0.211386,
+  "data_source": "Bundled project sensor and labelled training CSV files",
+  "execution_note": "Software pipeline run on the bundled dataset; not a physical sensor, Jetson, or LoRa field measurement.",
+  "model": "RandomForestClassifier trained on supplied training CSV",
+  "uart_messages_sent": 0,
+  "alert_percentages": {
+    "NORMAL": 79.17,
+    "WARNING": 0.0,
+    "HIGH_RISK": 20.83
+  },
+  "maximum_risk_probability": 1.0,
+  "minimum_risk_probability": 0.0,
+  "mean_sensor_values": {
+    "rainfall_mm_h": 6.049,
+    "water_level_cm": 44.359,
+    "soil_moisture_pct": 55.63,
+    "humidity_pct": 71.109
+  }
+}

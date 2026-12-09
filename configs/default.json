@@ -1,0 +1,8 @@
+{
+  "sampling_interval_seconds": 60,
+  "rolling_window": 3,
+  "normal_threshold": 0.35,
+  "warning_threshold": 0.65,
+  "random_state": 42,
+  "serial_baudrate": 9600
+}

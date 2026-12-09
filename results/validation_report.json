@@ -1,0 +1,20 @@
+{
+  "input_rows": 120,
+  "output_rows": 120,
+  "invalid_timestamps": 0,
+  "duplicate_timestamps_removed": 0,
+  "range_violations": {
+    "rainfall_mm_h": 1,
+    "water_level_cm": 0,
+    "soil_moisture_pct": 0,
+    "humidity_pct": 0
+  },
+  "missing_values_before_fill": {
+    "rainfall_mm_h": 1,
+    "water_level_cm": 0,
+    "soil_moisture_pct": 0,
+    "humidity_pct": 1
+  },
+  "median_sampling_interval_s": 60.0,
+  "nonpositive_intervals": 0
+}
